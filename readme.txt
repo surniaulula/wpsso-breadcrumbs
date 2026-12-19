@@ -79,6 +79,21 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 <h3>Changelog / Release Notes</h3>
 
+**Version 5.6.0-dev.1 (TBD)**
+
+* **New Features**
+	* None.
+* **Improvements**
+	* None.
+* **Bugfixes**
+	* None.
+* **Developer Notes**
+	* None.
+* **Requires At Least**
+	* PHP v7.4.33.
+	* WordPress v6.0.
+	* WPSSO Core v22.9.0-dev.1.
+
 **Version 5.5.0 (2025/12/23)**
 
 * **New Features**
@@ -94,29 +109,13 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 	* WordPress v6.0.
 	* WPSSO Core v21.11.1.
 
-**Version 5.4.0 (2025/12/20)**
-
-* **New Features**
-	* None.
-* **Improvements**
-	* None.
-* **Bugfixes**
-	* None.
-* **Developer Notes**
-	* Renamed the 'wpsso_add_custom_post_type_options' filter hook to 'wpsso_custom_post_type_options'.
-	* Renamed the 'wpsso_add_custom_taxonomy_options' filter hook to 'wpsso_custom_taxonomy_options'.
-* **Requires At Least**
-	* PHP v7.4.33.
-	* WordPress v5.9.
-	* WPSSO Core v21.11.0.
-
 == Upgrade Notice ==
+
+= 5.6.0-dev.1 =
+
+(TBD) None.
 
 = 5.5.0 =
 
 (2025/12/23) Updated `WpssoBcFilters->filter_json_data_https_schema_org_breadcrumblist()` to use the new `$mod` array 'post_primary_tax_slug' element.
-
-= 5.4.0 =
-
-(2025/12/20) Renamed the 'wpsso_add_custom_post_type_options' and 'wpsso_add_custom_taxonomy_options' filters hooks.
 
