@@ -79,12 +79,12 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 <h3>Changelog / Release Notes</h3>
 
-**Version 5.6.0-dev.1 (2026/12/19)**
+**Version 5.6.0-rc.1 (2026/12/19)**
 
 * **New Features**
 	* None.
 * **Improvements**
-	* Updated the minimum required version for WPSSO Core v22.9.0-dev.1.
+	* Updated the minimum required version for WPSSO Core v22.9.0-rc.1.
 * **Bugfixes**
 	* None.
 * **Developer Notes**
@@ -92,7 +92,7 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 * **Requires At Least**
 	* PHP v7.4.33.
 	* WordPress v6.0.
-	* WPSSO Core v22.9.0-dev.1.
+	* WPSSO Core v22.9.0-rc.1.
 
 **Version 5.5.0 (2025/12/23)**
 
@@ -111,9 +111,9 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 == Upgrade Notice ==
 
-= 5.6.0-dev.1 =
+= 5.6.0-rc.1 =
 
-(2026/12/19) Updated the minimum required version for WPSSO Core v22.9.0-dev.1.
+(2026/12/19) Updated the minimum required version for WPSSO Core v22.9.0-rc.1.
 
 = 5.5.0 =
 
