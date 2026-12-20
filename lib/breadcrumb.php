@@ -21,7 +21,7 @@ if ( ! class_exists( 'WpssoBcBreadcrumb' ) ) {
 
 			static $added_page_type_ids = array();
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			$prop_name  = 'itemListElement';
 			$item_count = isset( $json_data[ $prop_name ] ) ? count( $json_data[ $prop_name ] ) : 0;
@@ -197,7 +197,7 @@ if ( ! class_exists( 'WpssoBcBreadcrumb' ) ) {
 		 */
 		public static function get_mod_itemlist_links( array $mod, $lists_max = 1 ) {
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			/*
 			 * WpssoSchema->get_json_data() returns a two dimensional array of json data unless $single is true.

@@ -62,7 +62,7 @@ if ( ! function_exists( 'wpsso_bc_get_itemlist_html' ) ) {
 	 */
 	function wpsso_bc_get_itemlist_html( $lists_max = 1, $link_sep = ' > ', $include_self = false ) {
 
-		$wpsso =& Wpsso::get_instance();
+		$wpsso = Wpsso::get_instance();
 
 		/*
 		 * Note that in_the_loop() can be true in both archive and singular pages.
