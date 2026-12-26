@@ -12,7 +12,7 @@ Requires Plugins: wpsso
 Requires PHP: 7.4.33
 Requires At Least: 6.0
 Tested Up To: 7.2
-Stable Tag: 5.7.0
+Stable Tag: 5.8.0
 
 Schema BreadcrumbList markup in JSON-LD format for Google Rich Results.
 
